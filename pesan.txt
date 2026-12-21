@@ -1,2 +1,1 @@
-Ekstensi ElevenLabs generator ini sudah saya rombak total dan menambahkan fitur yang mungkin bisa mengatur untuk *generation text-to-speech*-nya.
-Dan nanti saya akan menambahkan beberapa *tools* di ElevenLabs. Contohnya *sound effects*, *dubbing* video, dan lain sebagainya. Semoga bisa terwujudkan. Dan selamat menggunakan. Ini sudah pembaruan jarak jauh.
+Hai, apa yang baru? Kecepatan dan nada saat kalian memutar media atau audio kini bisa Anda atur slider-nya secara monitoring. Di profil, kini Anda bisa melihat berapa persen karakter yang kalian gunakan, melihat ID IG kalian, bisa salin, dan menghapus "Tentang Developer". Saat di tab profil, "Tentang Developer" kini akan muncul di tab Workspace. Hai, hai!
