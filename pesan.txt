@@ -1,0 +1,2 @@
+Ekstensi ElevenLabs generator ini sudah saya rombak total dan menambahkan fitur yang mungkin bisa mengatur untuk *generation text-to-speech*-nya.
+Dan nanti saya akan menambahkan beberapa *tools* di ElevenLabs. Contohnya *sound effects*, *dubbing* video, dan lain sebagainya. Semoga bisa terwujudkan. Dan selamat menggunakan. Ini sudah pembaruan jarak jauh.
